@@ -58,9 +58,9 @@ rm -f %{buildroot}%{python2_sitelib}/backports/__init__.py*
 %{python2_sitelib}/backports.ssl_match_hostname-%{version}-*egg*
 
 %changelog
-* Wed Apr 03 2019 Tomas Orsava <torsava@redhat.com> - 3.5.0.1-11
-- Bumping due to problems with modular RPM upgrade path (#1695587)
-- Related: rhbz#1693974
+* Thu Apr 25 2019 Tomas Orsava <torsava@redhat.com> - 3.5.0.1-11
+- Bumping due to problems with modular RPM upgrade path
+- Resolves: rhbz#1695587
 
 * Mon Jul 16 2018 Lumír Balhar <lbalhar@redhat.com> - 3.5.0.1-10
 - First version for python27 module
